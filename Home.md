@@ -4,4 +4,5 @@ Shima is a simulator for intelligent environment. It provides users with tools f
 * modeling intelligent environments,
 * designing interaction scenario,
 * generating datasets.
+
 It is compatible with MacOS and Windows platforms.
