@@ -1,0 +1,3 @@
+The simulator starts with a scene named "Simulation". The user has to put simulation elements and actors into this scene. This section will describe Unity view. Explanation of ‘’elements’' and repositories are in the next section.
+
+We recommend users that want to use advanced features of Unity to read unity documentation at [https://docs.unity3d.com/Manual/index.html](https://docs.unity3d.com/Manual/index.html). In this document, we provide readers with elements to build and use our simulator.
