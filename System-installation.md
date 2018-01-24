@@ -1,0 +1,3 @@
+The simulator runs on Unity Game Engine. Unity is available on [https://unity3d.com](https://unity3d.com). Unity is free for personal use, however, it requires to create an account to download. System requirements are available at [https://unity3d.com/unity/system-requirements](https://unity3d.com/unity/system-requirements).
+
+Python is required to generated datasets. Python is available at [https://www.python.org](https://www.python.org).
